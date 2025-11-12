@@ -1,0 +1,32 @@
+{
+  "risk_per_trade": 0.02,
+  "auto_trade": false,
+  "watchlist": [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "HDFCBANK.NS",
+    "INFY.NS",
+    "ICICIBANK.NS",
+    "HINDUNILVR.NS",
+    "BHARTIARTL.NS",
+    "SBIN.NS",
+    "KOTAKBANK.NS",
+    "LT.NS",
+    "WIPRO.NS",
+    "AXISBANK.NS",
+    "ITC.NS",
+    "ASIANPAINT.NS",
+    "MARUTI.NS"
+  ],
+  "schedule": {
+    "market_analysis": "09:30",
+    "position_update": "15:00",
+    "report_generation": "16:00"
+  },
+  "trading_params": {
+    "max_positions": 10,
+    "max_position_size": 0.2,
+    "stop_loss_pct": 0.03,
+    "target_pct": 0.06
+  }
+}

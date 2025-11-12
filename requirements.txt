@@ -1,0 +1,10 @@
+pandas==2.1.4
+numpy==1.26.2
+yfinance==0.2.33
+nsepython==2.4
+requests==2.31.0
+python-dotenv==1.0.0
+ta==0.11.0
+matplotlib==3.8.2
+seaborn==0.13.0
+schedule==1.2.0
